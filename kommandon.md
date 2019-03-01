@@ -1,0 +1,10 @@
+mkdir 
+sudo
+echo
+cat
+more
+history
+passwd
+job 
+nano
+apt
